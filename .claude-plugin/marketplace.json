@@ -1,0 +1,19 @@
+{
+  "name": "predict_conversion",
+  "owner": {
+    "name": "Parallight Skills",
+    "url": "https://github.com/parallight-skills"
+  },
+  "metadata": {
+    "description": "Trial-to-Paid 转化预测:特征工程(交互+平方)+训练+校准三件可组合 skill,经 MCP 暴露,竞技 83.8%"
+  },
+  "plugins": [
+    {
+      "name": "predict_conversion",
+      "description": "Trial-to-Paid 转化预测:特征工程(交互+平方)+训练+校准三件可组合 skill,经 MCP 暴露,竞技 83.8%",
+      "version": "0.1.0",
+      "source": "./",
+      "category": "ml"
+    }
+  ]
+}
